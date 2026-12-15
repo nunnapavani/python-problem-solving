@@ -1,50 +1,50 @@
-# list=[1,2,3,4]
-# i=0
-# while i<len(list):
-#     print(list[i])
-#     i+=1
+ list=[1,2,3,4]
+i=0
+while i<len(list):
+    print(list[i])
+    i+=1
 
-# strings="pavani"
-# i=0
-# while i<len(strings):
-#     print(strings[i])
-#     i+=1
-
-
-# dic={
-#     "name":"pavani",
-#     "age":23,
-#     "gender":"female"
-#     }
-# items=list(dic.items())
-# i=0
-# while i<len(items):
-#     key,value=items[i]
-#     print(key,value)
-#     i+=1
-
-# def find_lcm(a,b):
-#     lcm=max(a,b)
-#     while True:
-#         if lcm%a ==0 and lcm%b==0:
-#             return lcm
-#         lcm+=1
-# num1=int(input("enter the number:"))
-# num2=int(input("enter the second number:"))
-# result=find_lcm(num1,num2)
-# print(f"num1,num2 lcm is{result}")        
+strings="pavan"
+i=0
+while i<len(strings):
+    print(strings[i])
+    i+=1
 
 
-# def find_gcd_while_loop(a, b):
-#     # Repeat the process until the remainder (b) becomes 0
-#     while b != 0:
-#         # a becomes b, and b becomes the remainder of a divided by b
-#         a, b = b, a % b
-#     return a
+dic={
+    "name":"pavani",
+    "age":23,
+    "gender":"female"
+    }
+items=list(dic.items())
+i=0
+while i<len(items):
+    key,value=items[i]
+    print(key,value)
+    i+=1
 
-# # Example usage:
-# num1 = 34
-# num2 = 22
+def find_lcm(a,b):
+    lcm=max(a,b)
+    while True:
+        if lcm%a ==0 and lcm%b==0:
+            return lcm
+        lcm+=1
+num1=int(input("enter the number:"))
+num2=int(input("enter the second number:"))
+result=find_lcm(num1,num2)
+print(f"num1,num2 lcm is{result}")        
+
+
+def find_gcd_while_loop(a, b):
+    # Repeat the process until the remainder (b) becomes 0
+    while b != 0:
+        # a becomes b, and b becomes the remainder of a divided by 
+        a, b = b, a % b
+    return a
+
+# Example usage:
+num1 = 34
+num2 = 22
 
 # result = find_gcd_while_loop(num1, num2)
 # print(f"The GCD of {num1} and {num2} is: {result}")
